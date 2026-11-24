@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: 2026 Mikhail Lopatkin
+# SPDX-License-Identifier: 0BSD
+
+.*
+!.gitignore
+!.gitattributes
+
+bin/
+build/
